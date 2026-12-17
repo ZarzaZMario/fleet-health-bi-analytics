@@ -100,7 +100,21 @@ Three pages, each tied to a decision:
 2. **Operational Deep Dive – Fleet & Ops:** inventory and % unproductive by city, workshop time by brand/model, GPS compliance and the list of assigned vehicles without GPS.
 3. **Risk & Recovery – Collections:** overdue balance by dpd bucket, risk by fleet status, daily delinquency trend, status transitions vs. risk, early-warning list by severity and reason.
 
-Screenshots of the dashboard can be added in `images/`.
+## Dashboard Preview
+
+Vehicle IDs in the tables are replaced with anonymized IDs (`VEH-001`, `VEH-002`, …).
+
+**1. Fleet Health – Leadership.** Executive view: % unproductive fleet (5.82%), median days to ready (18), 7-day default risk (32.29%), fleet size (7,554), composition, monthly trend, inventory turnover and the Top 50 vehicles idle more than 45 days.
+
+![Fleet Health – Leadership](images/01_fleet_health_leadership.png)
+
+**2. Operational Deep Dive – Fleet & Ops.** Inventory by city (city used as a proxy for hub/yard), % unproductive by city, workshop turnaround by brand/model, GPS installation vs. driver assignment gap, GPS compliance (93.1%) and the 211 assigned vehicles without GPS.
+
+![Operational Deep Dive – Fleet & Ops](images/02_operational_deep_dive.png)
+
+**3. Risk & Recovery – Collections.** Overdue balance (MXN 195.4M) and the 90+ dpd share (MXN 174.9M, 89%), default risk distribution, risk by fleet status, delinquency proxy trend, status transitions vs. risk, and the early-warning list.
+
+![Risk & Recovery – Collections](images/03_risk_and_recovery.png)
 
 ## Repository structure
 
@@ -118,6 +132,10 @@ fleet-health-bi-analytics/
 │   ├── 02_KPI_Data_Dictionary.xlsx  # KPI definitions, DAX formulas, data dictionary, cleaning rules, category mapping, open questions
 │   ├── 03_Implementation_Plan.docx  # 30/60/90-day plan, KPI ownership (RACI), governance
 │   └── 04_SQL_Cleaning_and_Profiling_Annex.docx  # Spanish technical annex: profiling, cleaning rules, SQL cookbook
+├── images/
+│   ├── 01_fleet_health_leadership.png
+│   ├── 02_operational_deep_dive.png
+│   └── 03_risk_and_recovery.png
 └── data/
     ├── raw/                         # Place the 4 source CSVs here (not published)
     └── model/                       # Output CSVs from 04_build_model.sql (not published)
